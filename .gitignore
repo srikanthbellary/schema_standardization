@@ -1,0 +1,69 @@
+# Sensitive data - schemas
+output/schemas/*.json
+!output/schemas/.gitkeep
+
+# Sensitive data - inputs
+input/
+inputs/
+*.csv
+
+# Sensitive data - outputs
+output/
+outputs/
+
+# Python environment
+venv/
+env/
+ENV/
+.venv
+schema_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
